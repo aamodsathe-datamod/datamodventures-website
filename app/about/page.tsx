@@ -110,7 +110,7 @@ export default function About() {
             <div className="bg-white p-8 rounded-2xl shadow-sm">
               <h3 className="text-xl font-bold text-datamod-navy mb-4">Deep Tech Focus</h3>
               <p className="text-gray-600">
-                We invest in companies building fundamental AI technology, not just applications. 
+                We invest in companies building fundamental AI technology. 
                 Sustainable competitive advantages come from deep technical moats.
               </p>
             </div>
