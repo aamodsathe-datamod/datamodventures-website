@@ -14,6 +14,9 @@ export default function Submit() {
     founder_email: '',
     company_name: '',
     company_stage: '',
+    company_website: '',
+    founder_linkedin: '',
+    company_location: '',
     video_url: '',
     deck_link: '',
     description: '',
@@ -35,6 +38,8 @@ export default function Submit() {
     if (!formData.founder_name.trim()) return 'Founder name is required'
     if (!formData.founder_email.trim()) return 'Email is required'
     if (!formData.company_name.trim()) return 'Company name is required'
+    if (!formData.founder_linkedin.trim()) return 'Founder LinkedIn profiles are required'
+    if (!formData.company_location.trim()) return 'Company location is required'
     
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
     if (!emailRegex.test(formData.founder_email)) return 'Please enter a valid email address'
@@ -85,6 +90,9 @@ export default function Submit() {
         founder_email: '',
         company_name: '',
         company_stage: '',
+        company_website: '',
+        founder_linkedin: '',
+        company_location: '',
         video_url: '',
         deck_link: '',
         description: '',
@@ -224,6 +232,63 @@ export default function Submit() {
                     <option value="series-b">Series B+</option>
                   </select>
                 </div>
+              </div>
+
+              {/* Additional Company Information */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <label htmlFor="company_website" className="block text-sm font-semibold text-datamod-navy mb-2">
+                    Company Website
+                  </label>
+                  <input
+                    type="url"
+                    id="company_website"
+                    name="company_website"
+                    value={formData.company_website}
+                    onChange={handleInputChange}
+                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-datamod-orange focus:border-transparent"
+                    placeholder="https://yourcompany.com"
+                  />
+                  <p className="text-sm text-gray-500 mt-1">
+                    Optional - your company website or landing page
+                  </p>
+                </div>
+
+                <div>
+                  <label htmlFor="company_location" className="block text-sm font-semibold text-datamod-navy mb-2">
+                    Company Location *
+                  </label>
+                  <input
+                    type="text"
+                    id="company_location"
+                    name="company_location"
+                    required
+                    value={formData.company_location}
+                    onChange={handleInputChange}
+                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-datamod-orange focus:border-transparent"
+                    placeholder="e.g., Bangalore, India"
+                  />
+                </div>
+              </div>
+
+              {/* Founder LinkedIn */}
+              <div>
+                <label htmlFor="founder_linkedin" className="block text-sm font-semibold text-datamod-navy mb-2">
+                  Founder LinkedIn Profiles *
+                </label>
+                <input
+                  type="text"
+                  id="founder_linkedin"
+                  name="founder_linkedin"
+                  required
+                  value={formData.founder_linkedin}
+                  onChange={handleInputChange}
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-datamod-orange focus:border-transparent"
+                  placeholder="https://linkedin.com/in/founder1, https://linkedin.com/in/founder2"
+                />
+                <p className="text-sm text-gray-500 mt-1">
+                  All founders' LinkedIn profiles, separated by commas
+                </p>
               </div>
 
               {/* Media Links */}

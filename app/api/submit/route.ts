@@ -11,7 +11,7 @@ export async function POST(request: NextRequest) {
     const body = await request.json()
     
     // Basic validation
-    if (!body.founder_name || !body.founder_email || !body.company_name) {
+    if (!body.founder_name || !body.founder_email || !body.company_name || !body.founder_linkedin || !body.company_location) {
       return NextResponse.json(
         { error: 'Missing required fields' },
         { status: 400 }
@@ -39,6 +39,9 @@ export async function POST(request: NextRequest) {
       founder_email: body.founder_email.toLowerCase().trim(),
       company_name: body.company_name.trim(),
       company_stage: body.company_stage || '',
+      company_website: body.company_website?.trim() || null,
+      founder_linkedin: body.founder_linkedin.trim(),
+      company_location: body.company_location.trim(),
       video_url: body.video_url?.trim() || null,
       deck_link: body.deck_link?.trim() || null,
       description: body.description?.trim() || '',
