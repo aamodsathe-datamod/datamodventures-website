@@ -50,7 +50,7 @@ export default function Header() {
                 href="/submit" 
                 className="bg-datamod-orange hover:bg-datamod-orange/90 text-white px-6 py-2 rounded-lg font-medium transition-colors duration-200"
               >
-                Submit Your Startup
+                Pitch Your Startup
               </Link>
             </div>
           </div>
@@ -96,7 +96,7 @@ export default function Header() {
                 className="block px-3 py-2 bg-datamod-orange text-white rounded-lg font-medium mt-2"
                 onClick={() => setIsMenuOpen(false)}
               >
-                Submit Your Startup
+                Pitch Your Startup
               </Link>
             </div>
           </div>

@@ -13,7 +13,7 @@ export default function Footer() {
                 alt="DataMod Ventures"
                 width={180}
                 height={60}
-                className="h-10 w-auto filter brightness-0 invert"
+                className="h-10 w-auto"
               />
             </Link>
             <p className="text-gray-300 text-sm leading-relaxed max-w-md">

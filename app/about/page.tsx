@@ -52,7 +52,7 @@ export default function About() {
                       <Target className="text-datamod-orange" size={28} />
                     </div>
                     <h4 className="font-semibold text-datamod-navy">Focus Areas</h4>
-                    <p className="text-sm text-gray-600">AI Infrastructure, LLMs, Automation</p>
+                    <p className="text-sm text-gray-600">AI Infra, AI Applications</p>
                   </div>
 
                   <div className="text-center">

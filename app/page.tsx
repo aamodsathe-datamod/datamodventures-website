@@ -30,7 +30,7 @@ export default function Home() {
                 className="bg-datamod-orange hover:bg-datamod-orange/90 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-colors duration-200 flex items-center gap-2"
                 onClick={() => trackEvent('cta_click', { location: 'hero', action: 'submit_startup' })}
               >
-                Submit Your Startup
+                Pitch Your Startup
                 <ArrowRight size={20} />
               </Link>
               <Link
@@ -152,14 +152,14 @@ export default function Home() {
               <h3 className="text-2xl font-bold text-datamod-navy mb-6">Ready to Build the Future?</h3>
               <p className="text-gray-600 mb-6">
                 If you're an ambitious AI founder based in India with plans to go-to-market in the US, 
-                we want to hear from you. Submit your startup and let's explore how we can fuel your growth.
+                we want to hear from you. Pitch your startup and let's explore how we can fuel your growth.
               </p>
               <Link
                 href="/submit"
                 className="bg-datamod-orange hover:bg-datamod-orange/90 text-white px-6 py-3 rounded-lg font-semibold transition-colors duration-200 inline-flex items-center gap-2"
                 onClick={() => trackEvent('cta_click', { location: 'why_now', action: 'submit_startup' })}
               >
-                Submit Your Startup
+                Pitch Your Startup
                 <ArrowRight size={18} />
               </Link>
             </div>
