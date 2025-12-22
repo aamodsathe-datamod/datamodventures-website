@@ -32,24 +32,14 @@ export default function About() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="order-2 lg:order-1">
               <h2 className="text-3xl md:text-4xl font-bold text-datamod-navy mb-6">
-                Meet Our Founding Partner
+                The Founding Team
               </h2>
               <div className="space-y-4">
-                <h3 className="text-2xl font-semibold text-datamod-orange">
-                  Aamod Sathe
-                </h3>
-                <p className="text-lg text-gray-600 font-medium">
-                  Founding Partner, DataMod Ventures
+                <p className="text-gray-600 leading-relaxed">
+                  Our founding team has over 20 years of hands on experience deploying and scaling AI products at Meta and Google. They understand deeply how the silicon valley ecosystem works.
                 </p>
                 <p className="text-gray-600 leading-relaxed">
-                  With deep experience in AI technologies and cross-border business development, 
-                  our founding partner brings a unique perspective to identifying and scaling AI startups 
-                  that can succeed in both Indian and US markets.
-                </p>
-                <p className="text-gray-600 leading-relaxed">
-                  Having witnessed firsthand the explosive growth potential when Indian AI talent 
-                  meets US market opportunities, DataMod Ventures was founded to systematically 
-                  back the most ambitious founders in this space.
+                  Our founding partners are also deeply networked in the Indian startup ecosystem. They are successful angel investors in Indian startups. Over the years they have witnessed firsthand the explosive growth potential when Indian AI talent meets US market opportunities, DataMod Ventures was founded to systematically back the most ambitious founders in this space.
                 </p>
               </div>
             </div>
