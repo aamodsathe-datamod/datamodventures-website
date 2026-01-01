@@ -4,19 +4,7 @@ import { useEffect } from 'react'
 import Link from 'next/link'
 import { trackEvent } from '../../lib/analytics'
 import { Calendar, ArrowRight, Clock } from 'lucide-react'
-
-// This will be replaced with dynamic blog posts from markdown files or CMS
-const PLACEHOLDER_POSTS = [
-  {
-    id: 'coming-soon',
-    title: 'Blog Coming Soon',
-    excerpt: 'We\'re preparing insightful content about AI investing, founder stories, and market trends. Stay tuned for our first posts!',
-    date: '2025-01-01',
-    readTime: '1 min',
-    category: 'Announcement',
-    slug: 'coming-soon'
-  }
-]
+import { BLOG_POSTS } from '../../lib/posts'
 
 export default function Blog() {
   useEffect(() => {
@@ -44,7 +32,7 @@ export default function Blog() {
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {PLACEHOLDER_POSTS.map((post) => (
+            {BLOG_POSTS.map((post) => (
               <article 
                 key={post.id}
                 className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-shadow duration-200"
@@ -83,23 +71,6 @@ export default function Blog() {
                 </div>
               </article>
             ))}
-          </div>
-
-          {/* Coming Soon Message */}
-          <div className="text-center mt-16">
-            <div className="bg-slate-50 rounded-2xl p-12 max-w-3xl mx-auto">
-              <h2 className="text-2xl font-bold text-datamod-navy mb-4">
-                More Content Coming Soon
-              </h2>
-              <p className="text-gray-600 mb-6">
-                We're working on creating valuable content about AI investing, startup ecosystems, 
-                and the unique opportunities in India-to-US market expansion. 
-              </p>
-              <p className="text-gray-600">
-                Topics we'll cover include founder interviews, market analysis, investment insights, 
-                and tactical advice for AI startups scaling internationally.
-              </p>
-            </div>
           </div>
         </div>
       </section>
