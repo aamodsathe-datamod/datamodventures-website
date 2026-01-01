@@ -20,11 +20,11 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: '2 min',
     category: 'Announcement',
     author: 'The DataMod Team',
-    content: `
-    ![New Beginnings](/datamod_first_post.png)
-    Every great journey begins with a single step—or in the world of code, a simple line of output: **"Hello, World."**
+    content: `![DataMod Ventures](/datamod_first_blog.png)
 
-    Today, we are quietly bringing **DataMod Ventures** online.
+Every great journey begins with a single step—or in the world of code, a simple line of output: **"Hello, World."**
+
+Today, we are quietly bringing **DataMod Ventures** online.
 
 For the past few months, we have been operating in the background—meeting founders, refining our thesis, and listening to the market. We have been deliberate about our pace. In an industry often defined by noise and speed, we chose signal and precision.
 
